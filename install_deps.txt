@@ -1,0 +1,9 @@
+# Install these new dependencies before running:
+
+pip install beautifulsoup4 youtube-transcript-api
+
+# Full dependency list for the entire project:
+pip install fastapi uvicorn chromadb llama-index llama-index-vector-stores-chroma \
+    llama-index-llms-ollama llama-index-embeddings-ollama pypdf reportlab \
+    streamlit requests pandas matplotlib bcrypt PyJWT psutil httpx \
+    beautifulsoup4 youtube-transcript-api

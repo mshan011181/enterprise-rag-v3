@@ -1,0 +1,44 @@
+# =====================================================
+# Enterprise AI Assistant — Full Requirements
+# Install once with: pip install -r requirements.txt
+# =====================================================
+
+# API framework
+fastapi
+uvicorn[standard]
+
+# Vector store + RAG
+chromadb
+llama-index
+llama-index-vector-stores-chroma
+llama-index-llms-ollama
+llama-index-embeddings-ollama
+
+# Document parsing
+pypdf
+openpyxl
+
+# Web scraping (for web link ingestion)
+beautifulsoup4
+requests
+
+# YouTube transcript ingestion
+youtube-transcript-api
+
+# PDF report generation
+reportlab
+
+# Frontend
+streamlit
+
+# Data
+pandas
+matplotlib
+
+# Authentication
+bcrypt
+PyJWT
+
+# System monitoring
+psutil
+httpx
